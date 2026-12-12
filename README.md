@@ -1,10 +1,16 @@
-# YiHan Chen
+<div align="center">
 
-苦B高三生 · 广州
+![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=26&pause=1000&color=6C8EBF&center=true&vCenter=true&width=500&lines=YiHan+Chen;%E9%AB%98%E4%B8%89%E5%9C%A8%E8%AF%BB;%E5%B9%BF%E5%B7%9E)
+
+</div>
+
+## 关于我
 
 - 🔭 正在做：维护 [VoiceHub-Plus](https://github.com/YH-Chen-Eternity/VoiceHub-Plus)，一个校园广播站点歌系统的社区版
 - 🌱 在学：全栈开发、部署与安全加固
 - 📫 联系：[zoinm616@163.com](mailto:zoinm616@163.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=YH-Chen-Eternity&label=Profile%20views)
 
 ## 🛠 技术栈
 
@@ -21,8 +27,14 @@
 
 ## 📊 GitHub 统计
 
+<div align="center">
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YH-Chen-Eternity&show_icons=true&hide_border=true&count_private=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YH-Chen-Eternity&layout=compact&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=YH-Chen-Eternity&hide_border=true)
+
+</div>
 
 ## 🐍 贡献记录
 
